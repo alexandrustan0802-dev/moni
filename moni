@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Simplu Despre Orice</title>
+    <style>
+        /* Stiluri Generale */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Stiluri Header (opțional, pentru navigare simplă) */
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1em 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+
+        /* Stiluri pentru Secțiunea Hero */
+        .hero {
+            background-image: url('https://via.placeholder.com/1500x800/007bff/FFFFFF?text=Imaginatie+si+Descoperire'); /* Imagine de fundal placeholder */
+            background-size: cover;
+            background-position: center;
+            height: 100vh; /* Ocupă toată înălțimea viewport-ului */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.4); /* Strat semi-transparent peste imagine */
+        }
+
+        .hero h2 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* Umbră pentru text, pentru lizibilitate */
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            max-width: 800px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+
+        /* Stiluri pentru Butoane */
+        .button {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 12px 25px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Buton Secundar (opțional) */
+        .button-secondary {
+            background-color: #6c757d;
+        }
+
+        .button-secondary:hover {
+            background-color: #5a6268;
+        }
+
+        /* Secțiunea de conținut simplă */
+        .content-section {
+            padding: 50px 20px;
+            text-align: center;
+            max-width: 960px;
+            margin: 40px auto;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .content-section h3 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #007bff;
+        }
+
+        .content-section p {
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Site-ul Meu Simplu</h1>
+        <!-- Navigare simplă, dacă ar fi necesar:
+        <nav>
+            <a href="#acasa">Acasă</a>
+            <a href="#despre">Despre Noi</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        -->
+    </header>
+
+    <main>
+        <!-- Secțiunea HERO -->
+        <section class="hero">
+            <h2>Bun Venit în Lumea Noastră!</h2>
+            <p>Aici vei descoperi idei noi, vei explora concepte interesante și vei găsi inspirația de care ai nevoie pentru a-ți atinge obiectivele.</p>
+            <div>
+                <a href="#despre" class="button">Află Mai Mult</a>
+                <a href="#contact" class="button button-secondary">Contactează-ne</a>
+            </div>
+        </section>
+
+        <!-- O secțiune de conținut simplă sub hero -->
+        <section id="despre" class="content-section">
+            <h3>Cine Suntem și Ce Facem</h3>
+            <p>Suntem o echipă pasionată dedicată să aducă valoare și informație în diverse domenii. De la articole informative la soluții creative, ne străduim să oferim o experiență utilă și plăcută vizitatorilor noștri.</p>
+            <p>Misiunea noastră este să simplificăm complexitatea și să facem cunoștințele accesibile tuturor.</p>
+            <a href="#" class="button">Vezi Serviciile Noastre</a>
+        </section>
+
+        <!-- Altă secțiune de conținut (opțional) -->
+        <section id="contact" class="content-section" style="background-color: #e9ecef;">
+            <h3>Intră în Contact</h3>
+            <p>Ai întrebări sau vrei să afli mai multe? Nu ezita să ne trimiți un mesaj!</p>
+            <p>Email: <a href="mailto:contact@exemplu.com">contact@exemplu.com</a></p>
+            <a href="#" class="button">Trimite un Email</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Site-ul Meu Simplu. Toate drepturile rezervate.</p>
+    </footer>
+
+</body>
+</html>
